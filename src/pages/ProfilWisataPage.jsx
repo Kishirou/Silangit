@@ -1,8 +1,10 @@
 const ProfilWisataPage = () => {
   return (
     <div className="container my-5">
-      <h1 className="text-center mb-4">Profil Sekar Langit</h1>
-      <img src="src/assets/img/IMG_4261.JPG" alt="Sekar Langit" className="img-fluid rounded shadow" />
+      <h1 className="text-center mb-4 fw-bold">PROFIL SEKAR LANGIT</h1>
+      <div className="text-center">
+        <img src="src/assets/img/IMG_4261.JPG" alt="Sekar Langit" className="img-fluid rounded shadow" />
+      </div>
 
       <div className="mt-4">
         <p className="text-justify">
@@ -17,7 +19,7 @@ const ProfilWisataPage = () => {
       </div>
 
       <div className="mt-5">
-        <h2 className="text-primary">Jam Operasional</h2>
+        <h2 style={{color: '#397D54'}}>Jam Operasional</h2>
         <p className="text-justify">
           "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
           eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
@@ -27,7 +29,7 @@ const ProfilWisataPage = () => {
       </div>
 
       <div className="mt-5">
-        <h2 className="text-primary">Fasilitas Umum</h2>
+        <h2 style={{color: '#397D54'}}>Fasilitas Umum</h2>
         <p className="text-justify">
           "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
           eiusmod tempor incididunt ut labore et dolore magna aliqua."
@@ -35,7 +37,7 @@ const ProfilWisataPage = () => {
       </div>
 
       <div className="mt-5">
-        <h2 className="text-primary">Kontak dan Pengaduan</h2>
+        <h2 style={{color: '#397D54'}}>Kontak dan Pengaduan</h2>
         <p className="text-justify">
           "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
           eiusmod tempor incididunt ut labore et dolore magna aliqua."

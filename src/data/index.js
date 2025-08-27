@@ -8,9 +8,25 @@ import KelasImage7 from "../assets/img/kelas/kelas-7.jpg";
 import KelasImage8 from "../assets/img/kelas/kelas-8.jpg";
 import KelasImage9 from "../assets/img/kelas/kelas-9.jpg";
 
-import People1 from "../assets/img/testimonial/people-1.jpg";
-import People2 from "../assets/img/testimonial/people-2.jpg";
-import People3 from "../assets/img/testimonial/people-3.jpg";
+import PLC from "../assets/img/infografis/PLC.jpg";
+import APKWATS from "../assets/img/infografis/APKWATS.png";
+import WASSL from "../assets/img/infografis/WASSL.jpg";
+import Psyche from "../assets/img/infografis/Psyche.jpg";
+
+import Gay1 from "../assets/img/galeri/Gay1.jpg";
+import Gay2 from "../assets/img/galeri/Gay2.jpg";
+import Gay3 from "../assets/img/galeri/Gay3.jpg";
+import Gay4 from "../assets/img/galeri/Gay4.jpg";
+import Gay5 from "../assets/img/galeri/Gay5.jpg";
+import Gay6 from "../assets/img/galeri/Gay6.jpg";
+import Gay7 from "../assets/img/galeri/Gay7.jpg";
+import Gay8 from "../assets/img/galeri/Gay8.jpg";
+import Gay9 from "../assets/img/galeri/Gay9.jpg";
+
+import mujahidin from "../assets/img/Artikel/ArtMaul.jpg";
+import mufall from "../assets/img/Artikel/ArtMaulFall.jpg";
+
+const cat ="https://jatengprov.go.id/wp-content/uploads/2020/10/IMG-20201016-WA0046.jpg";
 
 export const navLinks = [
   {
@@ -20,23 +36,28 @@ export const navLinks = [
   },
   {
     id: 2,
-    path: "Kelas",
-    text: "Kelas",
+    path: "TentangKami",
+    text: "Tentang Kami",
   },
   {
     id: 3,
-    path: "ProfilWisata", // Ubah path dari Testimoni ke ProfilWisata
-    text: "Profil", // Ubah teks dari Testimonial ke Profil
+    path: "ProfilWisata",
+    text: "Profil", 
   },
   {
     id: 4,
-    path: "FAQ",
-    text: "FAQ",
+    path: "PeraturanDesa",
+    text: "Produk Hukum",
   },
   {
     id: 5,
-    path: "Syarat",
-    text: "Syarat & Ketentuan",
+    path: "Informasi",
+    text: "Informasi",
+  },
+  {
+    id: 6,
+    path: "Galeri",
+    text: "Galeri",
   },
 ];
 
@@ -163,242 +184,162 @@ export const semuaKelas = [
 export const kelasTerbaru = [
   {
     id: 1,
-    image: KelasImage1,
-    star1: "fa-solid fa-star",
-    star2: "fa-solid fa-star",
-    star3: "fa-solid fa-star",
-    star4: "fa-solid fa-star",
-    star5: "fa-solid fa-star-half-stroke",
-    title: "Character Illustration with Adobe Illustrator",
-    price: "Rp. 300.000",
-    buy: "Beli Kelas",
-    delay: "",
+    image: WASSL,
+    title: "Penanganan Luka & Cedera"
   },
   {
     id: 2,
-    image: KelasImage2,
-    star1: "fa-solid fa-star",
-    star2: "fa-solid fa-star",
-    star3: "fa-solid fa-star",
-    star4: "fa-solid fa-star",
-    star5: "fa-solid fa-star",
-    title: "UI UX Website Design for Beginner with Figma",
-    price: "Rp. 340.000",
-    buy: "Beli Kelas",
-    delay: "200",
+    image: PLC,
+    title: "Alur Pengaduan Konsumen Wisata Air Terjun Sekarlangit"
   },
   {
     id: 3,
-    image: KelasImage3,
-    star1: "fa-solid fa-star",
-    star2: "fa-solid fa-star",
-    star3: "fa-solid fa-star",
-    star4: "fa-solid fa-star",
-    star5: "fa-solid fa-star",
-    title: "Mastering Web Developer Bootstrap 5",
-    price: "Rp. 280.000",
-    buy: "Beli Kelas",
-    delay: "400",
+    image: Psyche,
+    title: "Alur Pengaduan Konsumen Wisata Air Terjun Sekarlangit"
   },
   {
     id: 4,
-    image: KelasImage4,
-    star1: "fa-solid fa-star",
-    star2: "fa-solid fa-star",
-    star3: "fa-solid fa-star",
-    star4: "fa-solid fa-star",
-    star5: "fa-solid fa-star",
-    title: "Mastering Logo with Adobe Illustrator",
-    price: "Rp. 420.000",
-    buy: "Beli Kelas",
-    delay: "",
-  },
-  {
-    id: 5,
-    image: KelasImage5,
-    star1: "fa-solid fa-star",
-    star2: "fa-solid fa-star",
-    star3: "fa-solid fa-star",
-    star4: "fa-solid fa-star",
-    star5: "fa-solid fa-star",
-    title: "3D Modelling for Beginner with 3D Blender",
-    price: "Rp. 380.000",
-    buy: "Beli Kelas",
-    delay: "200",
-  },
-  {
-    id: 6,
-    image: KelasImage6,
-    star1: "fa-solid fa-star",
-    star2: "fa-solid fa-star",
-    star3: "fa-solid fa-star",
-    star4: "fa-solid fa-star",
-    star5: "fa-solid fa-star",
-    title: "Mastering Icon Design with Adobe Illustrator",
-    price: "Rp. 300.000",
-    buy: "Beli Kelas",
-    delay: "400",
+    image: APKWATS,
+    title: "Alur Pengaduan Konsumen Wisata Air Terjun Sekarlangit"
   },
 ];
 
-export const testimonial = [
+export const galerihomepage = [
   {
     id: 1,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People1,
-    name: "People 1",
-    skill: "UI UX Designer",
+    image: Gay1,
+    title: "LocalMan"
   },
   {
     id: 2,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People2,
-    name: "People 2",
-    skill: "Flutter Developer",
+    image: Gay2,
+    title: "Nature 1"
   },
   {
     id: 3,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People3,
-    name: "People 3",
-    skill: "Web Developer",
+    image: Gay3,
+    title: "Nature 2"
+  },
+];
+
+export const artikelinformation = [
+  {
+    id: 1,
+    image: mujahidin,
+    title: "Mbah Mujahidin, Tokoh Yang Telah Menemani Air Terjun Sekar Langit Selama 104 Tahun",
+    date: "25 Juli 2025",
+    author: "Maulana"
+  },
+  {
+    id: 2,
+    image: cat,
+    title: "Mbah Mujahidin, Tokoh Yang Telah Menemani Air Terjun Sekar Langit Selama 104 Tahun",
+    date: "25 Juli 2025",
+    author: "Maulana"
+  },
+  {
+    id: 3,
+    image: cat,
+    title: "Mbah Mujahidin, Tokoh Yang Telah Menemani Air Terjun Sekar Langit Selama 104 Tahun",
+    date: "25 Juli 2025",
+    author: "Maulana"
   },
   {
     id: 4,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People1,
-    name: "People 4",
-    skill: "UI UX Designer",
+    image: cat,
+    title: "Mbah Mujahidin, Tokoh Yang Telah Menemani Air Terjun Sekar Langit Selama 104 Tahun",
+    date: "25 Juli 2025",
+    author: "Maulana"
   },
   {
     id: 5,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People2,
-    name: "People 5",
-    skill: "Flutter Developer",
+    image: cat,
+    title: "Mbah Mujahidin, Tokoh Yang Telah Menemani Air Terjun Sekar Langit Selama 104 Tahun",
+    date: "25 Juli 2025",
+    author: "Maulana"
+  },
+];
+
+export const galeriData = [
+  {
+    id: 1,
+    title: "Air Terjun Sekar Langit",
+    image: Gay1,
+    description: "Pemandangan indah air terjun Sekar Langit dengan ketinggian 104 meter yang memukau pengunjung.",
+    date: "25 Juli 2025",
+    category: "Wisata Alam",
+    location: "Maulana, Semarang"
+  },
+  {
+    id: 2,
+    title: "Aktivitas Pengunjung",
+    image: Gay2,
+    description: "Para pengunjung menikmati keindahan alam dan melakukan berbagai aktivitas wisata.",
+    date: "24 Juli 2025",
+    category: "Aktivitas",
+    location: "Area Wisata Sekar Langit"
+  },
+  {
+    id: 3,
+    title: "Flora Sekitar Air Terjun",
+    image: Gay3,
+    description: "Keanekaragaman flora yang tumbuh subur di sekitar area air terjun.",
+    date: "23 Juli 2025",
+    category: "Flora",
+    location: "Kawasan Sekar Langit"
+  },
+  {
+    id: 4,
+    title: "Jalur Pendakian",
+    image: Gay4,
+    description: "Jalur pendakian menuju air terjun yang telah ditata dengan baik untuk kenyamanan pengunjung.",
+    date: "22 Juli 2025",
+    category: "Fasilitas",
+    location: "Rute Sekar Langit"
+  },
+  {
+    id: 5,
+    title: "Sunset di Puncak",
+    image: Gay5,
+    description: "Pemandangan matahari terbenam yang spektakuler dari puncak area wisata.",
+    date: "21 Juli 2025",
+    category: "Pemandangan",
+    location: "Puncak Sekar Langit"
   },
   {
     id: 6,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People3,
-    name: "People 6",
-    skill: "Web Developer",
+    title: "Kolam Alami",
+    image: Gay6,
+    description: "Kolam alami yang terbentuk di bawah air terjun, menjadi spot favorit pengunjung.",
+    date: "20 Juli 2025",
+    category: "Wisata Alam",
+    location: "Dasar Air Terjun"
   },
   {
     id: 7,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People1,
-    name: "People 7",
-    skill: "UI UX Designer",
+    title: "Jembatan Bambu",
+    image: Gay7,
+    description: "Jembatan bambu tradisional yang menghubungkan kedua sisi sungai.",
+    date: "19 Juli 2025",
+    category: "Fasilitas",
+    location: "Sungai Sekar Langit"
   },
   {
     id: 8,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People2,
-    name: "People 8",
-    skill: "Flutter Developer",
+    title: "Festival Budaya Lokal",
+    image: Gay8,
+    description: "Pertunjukan budaya lokal yang rutin diadakan untuk melestarikan tradisi daerah.",
+    date: "18 Juli 2025",
+    category: "Budaya",
+    location: "Area Pertunjukan"
   },
   {
     id: 9,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People3,
-    name: "People 9",
-    skill: "Web Developer",
-  },
-];
-
-export const dataSwiper = [
-  {
-    id: 1,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People1,
-    name: "People 1",
-    skill: "UI UX Designer",
-  },
-  {
-    id: 2,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People2,
-    name: "People 2",
-    skill: "Flutter Developer",
-  },
-  {
-    id: 3,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People3,
-    name: "People 3",
-    skill: "Web Developer",
-  },
-  {
-    id: 4,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People1,
-    name: "People 4",
-    skill: "UI UX Designer",
-  },
-  {
-    id: 5,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People2,
-    name: "People 5",
-    skill: "Flutter Developer",
-  },
-  {
-    id: 6,
-    desc: "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor, saepe a. Quod eos non, dolores sapiente dicta quam esse reprehenderit explicabo vitae nesciunt ut laborum harum, vel optio corporis voluptatem?",
-    image: People3,
-    name: "People 6",
-    skill: "Web Developer",
-  },
-];
-
-export const faq = [
-  {
-    id: 1,
-    eventKey: 0,
-    title: "Apakah ini Berlangganan?",
-    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id estlaborum.",
-  },
-  {
-    id: 2,
-    eventKey: 1,
-    title: "Bagaimana Sistem Belajarnya?",
-    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id estlaborum.",
-  },
-  {
-    id: 3,
-    eventKey: 2,
-    title: "Apakah Boleh di Share ke Orang Lain?",
-    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id estlaborum.",
-  },
-  {
-    id: 4,
-    eventKey: 3,
-    title: "Apakah Ada Grup Diskusi?",
-    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id estlaborum.",
-  },
-  {
-    id: 5,
-    eventKey: 4,
-    title: "Apakah dapat di Akses Selamanya?",
-    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id estlaborum.",
-  },
-  {
-    id: 6,
-    eventKey: 5,
-    title: "Apakah ada Mentornya?",
-    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id estlaborum.",
-  },
-  {
-    id: 7,
-    eventKey: 6,
-    title: "Apakah Saya Boleh Mendownload Videonya?",
-    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id estlaborum.",
-  },
-  {
-    id: 8,
-    eventKey: 7,
-    title: "Apakah boleh g anti Kelas ketika sudah Membeli?",
-    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id estlaborum.",
-  },
+    title: "Camping Ground",
+    image: Gay9,
+    description: "Area perkemahan yang disediakan bagi pengunjung yang ingin bermalam.",
+    date: "17 Juli 2025",
+    category: "Fasilitas",
+    location: "Area Perkemahan"
+  }
 ];

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2,
+    "title": "Aktivitas Pengunjung",
+    "image": "https://jatengprov.go.id/wp-content/uploads/2020/10/IMG-20201016-WA0046.jpg",
+    "description": "Para pengunjung menikmati keindahan alam dan melakukan berbagai aktivitas wisata.",
+    "date": "24 Juli 2025",
+    "category": "Aktivitas",
+    "location": "Area Wisata Sekar Langit"
+  },
+  {
+    "id": 3,
+    "title": "Flora Sekitar Air Terjun",
+    "image": "https://jatengprov.go.id/wp-content/uploads/2020/10/IMG-20201016-WA0046.jpg",
+    "description": "Keanekaragaman flora yang tumbuh subur di sekitar area air terjun.",
+    "date": "23 Juli 2025",
+    "category": "Flora",
+    "location": "Kawasan Sekar Langit"
+  }
+]
